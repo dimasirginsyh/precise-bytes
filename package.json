@@ -1,0 +1,52 @@
+{
+  "name": "precise-bytes",
+  "version": "1.0.0",
+  "description": "A precise, lightweight, and type-safe utility to convert bytes to human-readable strings.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mitoyus/precise-bytes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mitoyus/precise-bytes/issues"
+  },
+  "homepage": "https://github.com/mitoyus/precise-bytes#readme",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "bytes",
+    "converter",
+    "human-readable",
+    "precise",
+    "typescript",
+    "zero-dep",
+    "type-safe",
+    "2026"
+  ],
+  "author": "Dimas Irgiansyah Pratama",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  }
+}
