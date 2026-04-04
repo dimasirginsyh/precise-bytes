@@ -1,0 +1,14 @@
+name: Socket security scan
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  socket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Socket scan
+        uses: SocketDev/socket-basics-action@v1
+        with:
+          socket_security_api_key: ${{ secrets.SOCKET_SECURITY_API_KEY }}

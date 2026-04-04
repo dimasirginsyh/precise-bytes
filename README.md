@@ -1,5 +1,4 @@
-# precise-bytes
-
+[![CI](https://github.com/dimasirginsyh/precise-bytes/actions/workflows/ci.yml/badge.svg)](https://github.com/dimasirginsyh/precise-bytes/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/precise-bytes?style=flat-square)](https://www.npmjs.com/package/precise-bytes)
 [![license](https://img.shields.io/npm/l/precise-bytes?style=flat-square)](./LICENSE)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/precise-bytes?style=flat-square)](https://bundlephobia.com/result?p=precise-bytes)
@@ -10,7 +9,7 @@ A precise, lightweight, and type-safe utility to convert bytes into human-readab
 
 - **Type-Safe**: Written entirely in TypeScript for an excellent DX.
 - **O(1) Efficiency**: Uses a logarithmic approach instead of loops.
-- **Hybrid Build**: Supports both CommonJS (.js) and ES Modules (.mjs).
+- **Hybrid Build**: Supports both CommonJS (.cjs) and ES Modules (.js).
 - **Zero Dependencies**: Lightweight and secure.
 - **Yottabyte (YB) Support**: Handles massive datasets accurately.
 - **Tree-Shakable**: Optimizes your application bundle size.
@@ -68,6 +67,14 @@ Run tests with Vitest to ensure reliability:
 ```bash
 npm run test
 ```
+
+## 🔐 Security
+
+If you discover a security vulnerability, please see our [Security Policy](SECURITY.md).
+
+## 🤝 Contributing
+
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) to get started.
 
 ## 📄 License
 
