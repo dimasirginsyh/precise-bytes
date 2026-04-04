@@ -1,6 +1,6 @@
 {
   "name": "precise-bytes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A precise, lightweight, and type-safe utility to convert bytes to human-readable strings.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -18,12 +18,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mitoyus/precise-bytes.git"
+    "url": "git+https://github.com/dimasirginsyh/precise-bytes.git"
   },
   "bugs": {
-    "url": "https://github.com/mitoyus/precise-bytes/issues"
+    "url": "https://github.com/dimasirginsyh/precise-bytes/issues"
   },
-  "homepage": "https://github.com/mitoyus/precise-bytes#readme",
+  "homepage": "https://github.com/dimasirginsyh/precise-bytes#readme",
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
